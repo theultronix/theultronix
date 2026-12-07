@@ -5,7 +5,7 @@
 I like to build tools that turn repetitive work into automation.
 
 ## 🔧 What I build
-- **Data automation** — Excel/VBA tools for, forecasting.
+- **Data automation** — Excel/VBA tools for forecasting.
 - **Trading automation** — scripts and tools for market data and strategy workflows
 - **AI & tech experiments** — exploring how AI can speed up everyday work
 
