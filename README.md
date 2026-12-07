@@ -1,11 +1,11 @@
 # Hi, I'm Ultronix 👋
 
-**AI & tech builder · Workforce Management analyst · Automation enthusiast**
+**AI & tech builder · Forecaster · Automation enthusiast**
 
-I work in Workforce Management (scheduling, forecasting, operational metrics) and build tools that turn repetitive work into automation.
+I like to build tools that turn repetitive work into automation.
 
 ## 🔧 What I build
-- **WFM & data automation** — Excel/VBA tools for schedule processing, forecasting and reporting
+- **Data automation** — Excel/VBA tools for, forecasting.
 - **Trading automation** — scripts and tools for market data and strategy workflows
 - **AI & tech experiments** — exploring how AI can speed up everyday work
 
