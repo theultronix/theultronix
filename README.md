@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Ultronix 👋
 
-<!--
-**theultronix/theultronix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI & tech builder · Workforce Management analyst · Automation enthusiast**
 
-Here are some ideas to get you started:
+I work in Workforce Management (scheduling, forecasting, operational metrics) and build tools that turn repetitive work into automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 What I build
+- **WFM & data automation** — Excel/VBA tools for schedule processing, forecasting and reporting
+- **Trading automation** — scripts and tools for market data and strategy workflows
+- **AI & tech experiments** — exploring how AI can speed up everyday work
+
+## 🧰 Tools I use
+Excel · VBA · Python · Git & GitHub · AI assistants
+
+## 🌱 Currently learning
+Git & GitHub workflows, Python for automation, forecasting methods
+
+## 📫 Reach me
+theultronix@outlook.com
